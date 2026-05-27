@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mem-001",
+    "name": "佐藤 玲奈",
+    "nameRoman": "Reina Sato",
+    "department": "プロダクト開発本部 / バックエンドエンジニア",
+    "joinedYear": 2019,
+    "bio": "Go と PostgreSQL ばかり書いてます。最近の悩みは観葉植物が育ちすぎたこと。",
+    "photo": "images/members/mem-001.jpg",
+    "color": "#FFB4A6"
+  },
+  {
+    "id": "mem-002",
+    "name": "田島 健",
+    "nameRoman": "Ken Tajima",
+    "department": "デザイン本部 / プロダクトデザイナー",
+    "joinedYear": 2021,
+    "bio": "Figmaと散歩で生きています。サウナと深夜のSpotifyが救い。",
+    "photo": "images/members/mem-002.jpg",
+    "color": "#FFD2A6"
+  },
+  {
+    "id": "mem-003",
+    "name": "村上 ひかり",
+    "nameRoman": "Hikari Murakami",
+    "department": "コーポレート / 人事採用チーム",
+    "joinedYear": 2018,
+    "bio": "採用と社内イベントの中の人。社員の話を聞くのが好きでこのラジオを始めました。",
+    "photo": "images/members/mem-003.jpg",
+    "color": "#FFC4B8"
+  },
+  {
+    "id": "mem-004",
+    "name": "井上 颯太",
+    "nameRoman": "Sota Inoue",
+    "department": "プロダクト開発本部 / フロントエンドエンジニア（25新卒）",
+    "joinedYear": 2025,
+    "bio": "今年入社したばかり。TypeScript と React と、たまに釣り。",
+    "photo": "images/members/mem-004.jpg",
+    "color": "#FFAA9C"
+  },
+  {
+    "id": "mem-005",
+    "name": "桑原 美月",
+    "nameRoman": "Mizuki Kuwahara",
+    "department": "セールス本部 / カスタマーサクセス",
+    "joinedYear": 2022,
+    "bio": "もとは小学校の先生。今はお客様の伴走者として日々学んでいます。",
+    "photo": "images/members/mem-005.jpg",
+    "color": "#F7B1B1"
+  },
+  {
+    "id": "mem-006",
+    "name": "藤原 隆志",
+    "nameRoman": "Takashi Fujiwara",
+    "department": "SRE / インフラチーム",
+    "joinedYear": 2017,
+    "bio": "夜中のオンコールと朝のコーヒーが日課。Kubernetes と共に生きる。",
+    "photo": "images/members/mem-006.jpg",
+    "color": "#E9A8A8"
+  },
+  {
+    "id": "mem-007",
+    "name": "李 ジュンヒョク",
+    "nameRoman": "Junhyuk Lee",
+    "department": "データ本部 / データサイエンティスト",
+    "joinedYear": 2023,
+    "bio": "韓国出身。社内では「ジュン」と呼ばれてます。週末はクラフトビール巡り。",
+    "photo": "images/members/mem-007.jpg",
+    "color": "#FFC1A4"
+  },
+  {
+    "id": "mem-008",
+    "name": "中川 葵",
+    "nameRoman": "Aoi Nakagawa",
+    "department": "PR / ブランドコミュニケーション",
+    "joinedYear": 2020,
+    "bio": "社内報とこのラジオの編集担当。文字より声のほうが空気が残ると思っています。",
+    "photo": "images/members/mem-008.jpg",
+    "color": "#FFB89A"
+  }
+]
